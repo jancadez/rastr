@@ -17,10 +17,10 @@
 //!
 //! Q quits.
 
-use rolivec::color::Color;
-use rolivec::framebuffer::{Framebuffer, RenderingMode};
-use rolivec::math::{Vec3, Vec4};
-use rolivec::shade::{Fragment, Shader};
+use rastr::color::Color;
+use rastr::framebuffer::{Framebuffer, RenderingMode};
+use rastr::math::{Vec3, Vec4};
+use rastr::shade::{Fragment, Shader};
 use sdl3::event::Event;
 use sdl3::keyboard::Keycode;
 use sdl3::pixels::PixelFormat;
@@ -238,7 +238,7 @@ fn main() {
     let video_subsystem = sdl_context.video().unwrap();
 
     let window = video_subsystem
-        .window("rolivec: overdraw", WIDTH as u32, HEIGHT as u32)
+        .window("rastr: overdraw", WIDTH as u32, HEIGHT as u32)
         .position_centered()
         .build()
         .unwrap();

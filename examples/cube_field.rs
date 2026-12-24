@@ -7,12 +7,12 @@
 //!
 //! Q quits.
 
-use rolivec::camera::Camera;
-use rolivec::color::Color;
-use rolivec::framebuffer::{Framebuffer, RenderingMode};
-use rolivec::math::{Mat4, Vec3, Vec4};
-use rolivec::mesh::Mesh;
-use rolivec::shade::{Fragment, Mvp, Shader};
+use rastr::camera::Camera;
+use rastr::color::Color;
+use rastr::framebuffer::{Framebuffer, RenderingMode};
+use rastr::math::{Mat4, Vec3, Vec4};
+use rastr::mesh::Mesh;
+use rastr::shade::{Fragment, Mvp, Shader};
 use sdl3::event::Event;
 use sdl3::keyboard::{KeyboardState, Keycode, Scancode};
 use sdl3::pixels::PixelFormat;
@@ -148,7 +148,7 @@ fn main() {
     let video_subsystem = sdl_context.video().unwrap();
 
     let window = video_subsystem
-        .window("rolivec: cube_field", WIDTH as u32, HEIGHT as u32)
+        .window("rastr: cube_field", WIDTH as u32, HEIGHT as u32)
         .position_centered()
         .build()
         .unwrap();

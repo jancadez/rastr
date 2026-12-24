@@ -6,9 +6,9 @@
 //!
 //! Q quits.
 
-use rolivec::color::Color;
-use rolivec::framebuffer::Framebuffer;
-use rolivec::math::{Mat4, Vec2, Vec3, Vec4};
+use rastr::color::Color;
+use rastr::framebuffer::Framebuffer;
+use rastr::math::{Mat4, Vec2, Vec3, Vec4};
 use sdl3::event::Event;
 use sdl3::keyboard::Keycode;
 use sdl3::pixels::PixelFormat;
@@ -69,7 +69,7 @@ fn main() {
     let video_subsystem = sdl_context.video().unwrap();
 
     let window = video_subsystem
-        .window("rolivec: tesseract", WIDTH as u32, HEIGHT as u32)
+        .window("rastr: tesseract", WIDTH as u32, HEIGHT as u32)
         .position_centered()
         .build()
         .unwrap();

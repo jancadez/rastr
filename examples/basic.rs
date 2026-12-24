@@ -1,7 +1,7 @@
-use rolivec::color::Color;
-use rolivec::framebuffer::Framebuffer;
-use rolivec::math::{Mat4, Vec2, Vec3};
-use rolivec::shade::BarycentricShader;
+use rastr::color::Color;
+use rastr::framebuffer::Framebuffer;
+use rastr::math::{Mat4, Vec2, Vec3};
+use rastr::shade::BarycentricShader;
 use std::fs::{self, File};
 use std::io::{BufWriter, Result, Write};
 use std::path::Path;
